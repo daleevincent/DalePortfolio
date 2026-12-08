@@ -26,7 +26,7 @@
       "name": "IP Geolocation Tracker",
       "desc": "A full-stack web app built with React and Node.js that lets users search any IPv4 address and visualize its location on an interactive map. ",
       "image": "/DalePortfolio/images/ip-tracker.png",
-      "link": "https://github.com/daleevincent/Ip_GeoWeb_Frontend"
+      "link": "https://ip-geo-web-frontend.vercel.app/"
     },
     {
       "id": 5,

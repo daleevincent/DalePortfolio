@@ -36,7 +36,7 @@ export default function Projects() {
                     rel="noreferrer"
                     className="proj-link"
                   >
-                    {proj.link.includes('github.io') ? 'Live Demo' : 'View on GitHub'}
+                   {proj.link.includes('github.com') ? 'View on GitHub' : 'Live Demo'}
                     <span className="arrow-icon">↗</span>
                   </a>
                 </div>
